@@ -1,0 +1,22 @@
+{"properties": [
+  {
+    "name": "csvLocation",
+    "type": "java.lang.String",
+    "description": "A description for 'csvLocation'"
+  },
+  {
+    "name": "db2.datasource.url",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.url'"
+  },
+  {
+    "name": "db2.datasource.url",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.url'"
+  },
+  {
+    "name": "bulkUpdateHeader",
+    "type": "java.lang.String",
+    "description": "A description for 'bulkUpdateHeader'"
+  }
+]}

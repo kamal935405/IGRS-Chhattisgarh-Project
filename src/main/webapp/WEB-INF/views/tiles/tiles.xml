@@ -1,0 +1,830 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE tiles-definitions PUBLIC
+       "-//Apache Software Foundation//DTD Tiles Configuration 3.0//EN"
+       "http://tiles.apache.org/dtds/tiles-config_3_0.dtd">
+
+<tiles-definitions>
+
+	<definition name="base.definition"
+		template="/WEB-INF/views/tiles/mainTemplate.jsp">
+		<put-attribute name="title" value=""></put-attribute>
+		<put-attribute name="header"
+			value="/WEB-INF/views/tiles/header.jsp"></put-attribute>
+		<put-attribute name="menu"
+			value="/WEB-INF/views/tiles/menu.jsp"></put-attribute>
+		<put-attribute name="body" value=""></put-attribute>
+		<put-attribute name="footer"
+			value="/WEB-INF/views/tiles/footer.jsp"></put-attribute>
+	</definition>
+
+	<definition name="main.definition"
+		template="/WEB-INF/views/tiles/basicTiles/basicTemplate.jsp">
+		<put-attribute name="title" value=""></put-attribute>
+		<put-attribute name="body" value=""></put-attribute>
+	</definition>
+
+
+	<definition name="error" extends="main.definition">
+		<put-attribute name="title" value="Error"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/index.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="dataEntryBulkUpload1"
+extends="base.definition">
+<put-attribute name="title"
+value="Data Entry Bulk Upload"></put-attribute>
+<put-attribute name="body"
+value="/WEB-INF/views/temp/dataEntryBulkUpload.jsp"></put-attribute>  
+</definition>
+
+
+<definition name="logsUploadUser"
+extends="base.definition">
+<put-attribute name="title"
+value="Data Entry Bulk Upload"></put-attribute>
+<put-attribute name="body"
+value="/WEB-INF/views/temp/logsUploadUser.jsp"></put-attribute>  
+</definition>
+
+
+<definition name="userWorkReport"
+extends="base.definition">
+<put-attribute name="title"
+value="Data entry user work report"></put-attribute>
+<put-attribute name="body"
+value="/WEB-INF/views/temp/userWorkReport.jsp"></put-attribute>  
+</definition>
+
+
+<definition name="totalReport"
+extends="base.definition">
+<put-attribute name="title"
+value="Data entry Total work report"></put-attribute>
+<put-attribute name="body"
+value="/WEB-INF/views/temp/totalReport.jsp"></put-attribute>  
+</definition>
+
+
+<definition name="monthlyWorkReport"
+extends="base.definition">
+<put-attribute name="title"
+value="Monthly work report"></put-attribute>
+<put-attribute name="body"
+value="/WEB-INF/views/temp/monthlyWorkReport.jsp"></put-attribute>  
+</definition>
+
+
+<definition name="assignUserWorkReport"
+extends="base.definition">
+<put-attribute name="title"
+value="Data entry Assign user work report"></put-attribute>
+<put-attribute name="body"
+value="/WEB-INF/views/temp/assignUserWorkReport.jsp"></put-attribute>  
+</definition>
+
+
+	<definition name="departments/BulkUploadByCsv"
+		extends="base.definition">
+		<put-attribute name="title" value="Bulk Upload By Csv"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/BulkUploadByCsv.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="departments/volumeCSVUpload"
+		extends="base.definition">
+		<put-attribute name="title" value="Bulk Upload By Csv of volume sequence"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/volumeCSVUpload.jsp"></put-attribute>
+	</definition>
+	
+	
+
+	<definition name="errorPage" extends="main.definition">
+		<put-attribute name="title" value="Error"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/errorPage.jsp"></put-attribute>
+	</definition>
+
+	<definition name="error405" extends="main.definition">
+		<put-attribute name="title" value="Error"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/error405.jsp"></put-attribute>
+	</definition>
+
+
+	<definition name="index" extends="main.definition">
+		<put-attribute name="title" value="AGH_RANCHI"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/index.jsp"></put-attribute>
+	</definition>
+	<definition name="index" extends="main.definition">
+		<put-attribute name="title" value="IGRS"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/index.jsp"></put-attribute>
+	</definition>
+
+
+	<definition name="generateLogReport"
+		extends="base.definition">
+		<put-attribute name="title" value="Generate Log Report"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/generateLogReport.jsp"></put-attribute>
+	</definition>
+	<definition name="home" extends="base.definition">
+		<put-attribute name="title"
+			value="Document Management System"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/home.jsp"></put-attribute>
+	</definition>
+
+	<definition name="activitiesHistory"
+		extends="base.definition">
+		<put-attribute name="title"
+			value="Document Management System"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/activitiesHistory.jsp"></put-attribute>
+	</definition>
+
+	<!-- ======================================================================== -->
+	<definition name="users/userDetailsForUserModule"
+		extends="base.definition">
+		<put-attribute name="title" value="User Details"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/users/userDetailsForUserModule.jsp"></put-attribute>
+	</definition>
+
+
+	<definition name="users/userDetails"
+		extends="base.definition">
+		<put-attribute name="title" value="User Details"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/users/userDetails.jsp"></put-attribute>
+	</definition>
+
+	<definition name="users/currentUsers"
+		extends="base.definition">
+		<put-attribute name="title" value="Current Users"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/users/currentUsers.jsp"></put-attribute>
+	</definition>
+
+	<definition name="users/users" extends="base.definition">
+		<put-attribute name="title" value="Manage Users"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/users/users.jsp"></put-attribute>
+	</definition>
+
+	<definition name="users/ceoDetails"
+		extends="base.definition">
+		<put-attribute name="title" value="CEO Details"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/users/ceoDetails.jsp"></put-attribute>
+	</definition>
+
+	<definition name="users/addUser" extends="base.definition">
+		<put-attribute name="title" value="Add User"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/users/addUser.jsp"></put-attribute>
+	</definition>
+
+	<definition name="users/userProfile"
+		extends="base.definition">
+		<put-attribute name="title" value=" User Profile"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/users/userProfile.jsp"></put-attribute>
+	</definition>
+
+	<definition name="departments/bulkUpload"
+		extends="base.definition">
+		<put-attribute name="title" value="Bulk Upload"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/bulkUpload.jsp"></put-attribute>
+	</definition>
+
+
+	<definition name="errorPage" extends="main.definition">
+		<put-attribute name="title" value="Error"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/errorPage.jsp"></put-attribute>
+	</definition>
+
+	<definition name="click" extends="main.definition">
+		<put-attribute name="title" value="AGH_RANCHI"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/Clickjack.jsp"></put-attribute>
+	</definition>
+
+
+
+
+
+	<!-- =====================================Department1=============================================== -->
+
+
+	<definition name="tracking/documentAudit"
+		extends="base.definition">
+		<put-attribute name="title" value="Tracking"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/documentAudit.jsp"></put-attribute>
+	</definition>
+
+	<definition name="tracking/logs" extends="base.definition">
+		<put-attribute name="title" value="Logs"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/logs.jsp"></put-attribute>
+	</definition>
+
+
+	<definition name="departments/uploadDashboard"
+		extends="base.definition">
+		<put-attribute name="title" value="Upload Dashboard"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/uploadDashboard.jsp"></put-attribute>
+	</definition>
+
+	<definition name="departments/retrievalDashboard"
+		extends="base.definition">
+		<put-attribute name="title" value="Retrivals Dashboard"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/retrievalDashboard.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="temp/uploadLogin"
+		extends="main.definition">
+		<put-attribute name="title" value="Upload Login"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/temp/uploadLogin.jsp"></put-attribute>
+	</definition>
+	
+	
+
+
+
+
+	<definition name="district/upload" extends="base.definition">
+		<put-attribute name="title" value="Upload Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/upload.jsp"></put-attribute>
+	</definition>
+
+	<definition name="subDistrict/upload"
+		extends="main.definition">
+		<put-attribute name="title"
+			value="Upload SubDistrict Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/uploadBalod.jsp"></put-attribute>
+	</definition>
+
+	<definition name="departments/uploadBulk"
+		extends="base.definition">
+		<put-attribute name="title" value="Bulk Upload"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/bulkUpload.jsp"></put-attribute>
+	</definition>
+
+
+	<definition name="district/verifyDashboard"
+		extends="base.definition">
+		<put-attribute name="title" value="Verify Dashboard"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/verifyDashboard.jsp"></put-attribute>
+	</definition>
+
+	<definition name="district/retrievalDashboard"
+		extends="base.definition">
+		<put-attribute name="title" value="Retrieval Dashboard"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/retrievalDashboard.jsp"></put-attribute>
+	</definition>
+	
+	
+	<definition name="temp/upload"
+		extends="base.definition">
+		<put-attribute name="title" value="Uploading Dashboard"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/temp/upload.jsp"></put-attribute>
+	</definition>
+	
+	
+	<definition name="temp/retrieve"
+		extends="base.definition">
+		<put-attribute name="title" value="Retrieval Dashboard"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/temp/retrieve.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="temp/addUploadUser"
+		extends="base.definition">
+		<put-attribute name="title" value="Add Upload User"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/temp/addUploadUser.jsp"></put-attribute>
+	</definition>
+	
+
+<definition name="dataEntryDataTrack"
+		extends="base.definition">
+		<put-attribute name="title" value="Add Upload User"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/temp/dataEntryDataTrack.jsp"></put-attribute>
+	</definition>
+
+
+<definition name="soft/districtStatus" extends="base.definition">
+		<put-attribute name="title" value="district Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/soft/districtStatus.jsp"></put-attribute>
+	</definition>
+	
+	
+	
+	
+<definition name="soft/subDistrictStatus" extends="base.definition">
+		<put-attribute name="title" value="Sub district Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/soft/subDistrictStatus.jsp"></put-attribute>
+	</definition>
+	
+	
+	
+	
+		
+<definition name="soft/volumeStatus" extends="base.definition">
+		<put-attribute name="title" value="volume Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/soft/volumeStatus.jsp"></put-attribute>
+	</definition>
+	
+
+
+	<definition name="district/retrieve"
+		extends="base.definition">
+		<put-attribute name="title" value="Retrieve Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/retrieve.jsp"></put-attribute>
+	</definition>
+
+	<definition name="subDistrict/retrieve"
+		extends="main.definition">
+		<put-attribute name="title"
+			value="Retrieve SubDistrict Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/retrieveBalod.jsp"></put-attribute>
+	</definition>
+
+	<definition name="district/update" extends="main.definition">
+		<put-attribute name="title" value="Update Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/update.jsp"></put-attribute>
+	</definition>
+
+	<definition name="district/verify" extends="base.definition">
+		<put-attribute name="title" value="Verify Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/verify.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="subDistrict/verify"
+		extends="main.definition">
+		<put-attribute name="title" value="Verify Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/verifyBalod.jsp"></put-attribute>
+	</definition>
+	
+	
+	<definition name="district/verify1" extends="base.definition">
+		<put-attribute name="title" value="Verify Record"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/verify.jsp"></put-attribute>
+			<put-attribute name="body"
+			value="/WEB-INF/views/district/Balod/verifyBalod.jsp"></put-attribute>
+			
+			
+	</definition>
+	
+	
+	
+
+	<definition name="searchFile" extends="base.definition">
+		<put-attribute name="title" value="Search File"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/searchFile.jsp"></put-attribute>
+	</definition>
+
+	<definition name="validationReport"
+		extends="base.definition">
+		<put-attribute name="title" value="Search File"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/validationReport.jsp"></put-attribute>
+	</definition>
+
+	<definition name="register" extends="base.definition">
+		<put-attribute name="title" value="Register Data"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/register.jsp"></put-attribute>
+	</definition>
+
+	<definition name="missingVolume" extends="base.definition">
+		<put-attribute name="title"
+			value="Search Missing Volume"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/volumeSequence/missingVolume.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="GenerateReport" extends="base.definition">
+		<put-attribute name="title"
+			value="GenerateReport"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/GenerateReport.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="mismatchVolume" extends="base.definition">
+		<put-attribute name="title"
+			value="Search Missing Volume"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/mismatchVolume.jsp"></put-attribute>
+	</definition>
+
+	<definition name="returnFile" extends="base.definition">
+		<put-attribute name="title" value="Return File Data"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/returnFile.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="bulkUpdateVolume" extends="base.definition">
+		<put-attribute name="title" value="Bulk Update Volume"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/bulkUpdateVolume.jsp"></put-attribute>
+	</definition>
+
+	<definition name="uploadTracking" extends="base.definition">
+		<put-attribute name="title" value="Track Upload Data"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/uploadTracking.jsp"></put-attribute>
+	</definition>
+
+
+	<definition name="notifications" extends="base.definition">
+		<put-attribute name="title" value="Notifications 7 days"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/notifications.jsp"></put-attribute>
+	</definition>
+	
+		<definition name="softwareTracking" extends="base.definition">
+		<put-attribute name="title" value="Software Tracking"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/softwareTracking.jsp"></put-attribute>
+	</definition>
+	
+	
+	
+
+	<definition name="filesInfo" extends="base.definition">
+		<put-attribute name="title" value="files Info"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/filesInfo.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="departments/csvUpload"
+		extends="base.definition">
+		<put-attribute name="title" value="CSV Upload"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/csvUpload.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="departments/csvUpload2"
+		extends="base.definition">
+		<put-attribute name="title" value="CSV Upload 2"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/csvUpload2.jsp"></put-attribute>
+	</definition>
+	
+		<definition name="departments/fileBulkUpload"
+	extends="base.definition">
+	<put-attribute name="title" value="Bulk Upload"></put-attribute>
+	<put-attribute name="body"
+	value="/WEB-INF/views/departments/pdfUpload.jsp"></put-attribute>
+	</definition>
+	
+	
+		<!-- add by @Kamal  -->
+		<!-- Date 08-12-2022  -->
+	<definition name="departments/bulkPdfReplace"
+	extends="base.definition">
+	<put-attribute name="title" value="BULK PDF REPLACE "></put-attribute>
+	<put-attribute name="body"
+	value="/WEB-INF/views/departments/bulkPdfReplace.jsp"></put-attribute>
+	</definition>
+	
+	
+	<definition name="addVerifyUser"
+	extends="base.definition">
+	<put-attribute name="title" value="Add Verify User"></put-attribute>
+	<put-attribute name="body"
+	value="/WEB-INF/views/QualityCheck/addVerifyUser.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="verifyLogin"
+	extends="main.definition">
+	<put-attribute name="title" value="Verify DMS"></put-attribute>
+	<put-attribute name="body"
+	value="/WEB-INF/views/QualityCheck/verifyLogin.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="verifyUserDashboard"
+	extends="base.definition">
+	<put-attribute name="title" value="Verify Root DMS"></put-attribute>
+	<put-attribute name="body"
+	value="/WEB-INF/views/QualityCheck/verifyUserDashboard.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="qcUser/retrieve"
+	extends="base.definition">
+	<put-attribute name="title" value="Add Verify User"></put-attribute>
+	<put-attribute name="body"
+	value="/WEB-INF/views/QualityCheck/retrieve.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="qcUser/incorrectDataEntry"
+	extends="base.definition">
+	<put-attribute name="title" value="Incorrect Data Entry"></put-attribute>
+	<put-attribute name="body"
+	value="/WEB-INF/views/QualityCheck/incorrectDataEntry.jsp"></put-attribute>
+	</definition>
+	
+	
+	<definition name="qcUser/verifyUserDetails"
+		extends="base.definition">
+		<put-attribute name="title" value="Verify User Details"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/QualityCheck/verifyUserDetails.jsp"></put-attribute>
+	</definition>
+	<definition name="logsQCUser" extends="base.definition">
+		<put-attribute name="title" value="Logs QC User"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/QualityCheck/logsQCUser.jsp"></put-attribute>
+	</definition>
+	<definition name="vendorReport" extends="base.definition">
+		<put-attribute name="title" value="Vendor Report Home"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/QualityCheck/vendorReport.jsp"></put-attribute>
+	</definition>
+
+
+	<definition name="unAssign" extends="base.definition">
+		<put-attribute name="title" value="Un-Assign Pdf"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/temp/unAssign.jsp"></put-attribute>
+	</definition>
+
+	<definition name="missingPdf" extends="base.definition">
+		<put-attribute name="title" value="Search Missing PDF"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/volumeSequence/missingPdf.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="departments/bulkUpdate"
+		extends="base.definition">
+		<put-attribute name="title" value="Bulk Update"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/departments/bulkUpdate.jsp"></put-attribute>
+	</definition>
+<!-- ++++++++++++++++++++++++++++++++++Check Sub Menu +++++++++++++++++++++++++++++++++ -->	
+	
+	<definition name="check/MismatchEntry" extends="base.definition">
+		<put-attribute name="title" value="Volume Mismatch"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/MismatchEntry.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="check/MismatchDocumentEntry" extends="base.definition">
+		<put-attribute name="title" value="Document Mismatch"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/MismatchDocumentEntry.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="check/MismatchNoofDocumentsEntry" extends="base.definition">
+		<put-attribute name="title" value="No of Documents Mismatch"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/MismatchNoofDocumentsEntry.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="check/mismatchVolumeSequence" extends="base.definition">
+		<put-attribute name="title" value="Checking Volume Sequence"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/mismatchVolumeSequence.jsp"></put-attribute>		
+			
+	</definition>
+	
+	
+	<definition name="mergeDeletedFiles" extends="base.definition">
+		<put-attribute name="title"
+			value="MergeDeletedFiles"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/mergeDeletedFiles.jsp"></put-attribute>
+	</definition>
+	
+	
+	<definition name="tempDeletedFiles" extends="base.definition">
+		<put-attribute name="title"
+			value="TempDeletedFiles"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/tempDeletedFiles.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Kamal  -->
+	<definition name="deleteDoucmentsNo" extends="base.definition">
+		<put-attribute name="title"
+			value="deleteDoucmentsNo"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/deleteDocuments.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Kamal  -->
+	<definition name="createVolumeLots" extends="base.definition">
+		<put-attribute name="title"
+			value="Create Volume Lots"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/createVolumeLots.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Kamal  -->
+	<definition name="filesStatus" extends="base.definition">
+		<put-attribute name="title"
+			value="File Status"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/filesStatus.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Kamal  -->
+	<definition name="volumeSequenceData" extends="base.definition">
+		<put-attribute name="title"
+			value="Volume Sequence Data"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/volumeSequenceData.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Kamal  -->
+	<definition name="lotsFileIds" extends="base.definition">
+		<put-attribute name="title"
+			value="Lots File Ids "></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/lotsFileIds.jsp"></put-attribute>
+	</definition>
+
+		<!-- add by @Ankush on 09-08-2022 -->
+	<definition name="updateJson" extends="base.definition">
+		<put-attribute name="title" value="Update Json"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/updateJson/updateJson.jsp"></put-attribute>
+	</definition>
+	
+	
+	<!-- add by @Kamal  -->
+	<definition name="lotsFilesStatus" extends="base.definition">
+		<put-attribute name="title"
+			value="Lots Files Status "></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/lotsFilesStatus.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Preeti on 21-09-2022  -->
+	<definition name="dailyReport" extends="base.definition">
+		<put-attribute name="title"
+			value="Users Daily Report"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/dailyReport.jsp"></put-attribute>
+	</definition>
+	<!-- add by @Kamal  -->
+	<definition name="dataCorrection" extends="base.definition">
+		<put-attribute name="title"
+			value="Data Correction "></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/dataCorrection.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Kamal  -->
+	<definition name="dateOfRegistrationCorrection" extends="base.definition">
+		<put-attribute name="title"
+			value="Date Of Registration Correction"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/dateOfRegistrationCorrection.jsp"></put-attribute>
+	</definition>
+	
+	
+	<!-- add by @Kamal  -->
+	<definition name="srLocationCorrection" extends="base.definition">
+		<put-attribute name="title"
+			value="Sr Location Correction"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/srLocationCorrection.jsp"></put-attribute>
+	</definition>
+	<definition name="tempDataPage" extends="base.definition">
+		<put-attribute name="title" value="Temp Data Page"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/tempDataPage.jsp"></put-attribute>
+	</definition>
+	
+	
+	
+	<!-- add by @Kamal  -->
+	<definition name="dataInformation" extends="base.definition">
+		<put-attribute name="title"
+			value="Data Information"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/dataInformation.jsp"></put-attribute>
+	</definition>
+	
+	
+	<!-- add by @Kamal  -->
+	<definition name="clientReport" extends="base.definition">
+		<put-attribute name="title"
+			value="clientReport"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/clientReport.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Kamal  -->
+	<definition name="workReportVerifyUser" extends="base.definition">
+		<put-attribute name="title"
+			value="workReportVerifyUser"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/QualityCheck/workReportVerifyUser.jsp"></put-attribute>
+	</definition>
+	<!-- add by @Ankush  -->
+	<definition name="dailyScanningReport" extends="base.definition">
+		<put-attribute name="title"
+			value="Scanning Report"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/dailyScanningReport.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Ankush  -->
+	<definition name="trackigrs" extends="base.definition">
+		<put-attribute name="title"
+			value="Track IGRS"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/trackigrs.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="trackverification" extends="base.definition">
+		<put-attribute name="title"
+			value="Track Verification"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/trackverification.jsp"></put-attribute>
+	</definition>
+	
+	
+	<!-- add by @Ankush  -->
+	<definition name="trackDistrict" extends="base.definition">
+		<put-attribute name="title"
+			value="Track IGRS"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/trackDistrict.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Ankush  -->
+	<definition name="trackSubDistrict" extends="base.definition">
+		<put-attribute name="title"
+			value="Track IGRS"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/trackSubDistrict.jsp"></put-attribute>
+	</definition>
+
+	<!-- add by @Ankush -->
+	<definition name="trackLots" extends="base.definition">
+		<put-attribute name="title" value="Track Lots"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/trackLots.jsp"></put-attribute>
+	</definition>
+	<!-- add by @Kamal  -->
+	<definition name="totalDataInformation" extends="base.definition">
+		<put-attribute name="title"
+			value="Total Data Information"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/totalDataInformation.jsp"></put-attribute>
+	</definition>
+	<definition name="uploadVolumeSequence" extends="base.definition">
+		<put-attribute name="title"
+			value="Total Data Information"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/uploadVolumeSequence.jsp"></put-attribute>
+	</definition>
+	
+	<definition name="dailyProgressReport" extends="base.definition">
+		<put-attribute name="title"
+			value="Daily Progress Report"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/tracking/dailyProgressReport.jsp"></put-attribute>
+	</definition>
+	
+	<!-- add by @Kamal on 06-03-2023  -->
+	<definition name="clientWorkByDates" extends="base.definition">
+		<put-attribute name="title"
+			value="Client Work Report"></put-attribute>
+		<put-attribute name="body"
+			value="/WEB-INF/views/check/clientWorkByDates.jsp"></put-attribute>
+	</definition>
+	
+</tiles-definitions>

@@ -1,0 +1,161 @@
+{
+	"chhattisgarh": {
+		"districtData": {
+			"BALOD": {
+				"BALOD":"BA",
+				"DONDILOHARA":"DO",
+				"DALLIRAJHARA":"DA",
+				"GURUR":"GU",
+				"GUNDARDEHI":"GN"
+			},
+			"BALODABAZAR": {
+				"BALODABAZAR": "BB",
+				"KASDOL": "KA",
+				"PALARI": "PI",
+				"BILIGARH": "BI",
+				"BILAIGARH":"BI",
+				"SIMGA": "SG",
+				"BHATAPARA": "BH"
+			},
+			"RAIPUR": {
+				"RAIPUR_SR1-SR2-SR3-SR4": "RA",
+				"TILDA": "TI",
+				"ABHANPUR": "AB",
+				"ARANG": "AR"
+			},
+			"MAHASAMUND": {
+				"MAHASAMUND": "MA",
+				"SARAIPALI": "SA",
+				"BASNA":"BS",
+				"PITHORA":"PH"
+		    },
+			"GARIYABAND": {
+				"GARIYABAND": "GA",
+				"DEVBHOG": "DE",
+				"RAJIM": "RJ"
+			},
+			"BILASPUR": {
+				"BILASPUR_SR1-SR2-SR3": "BP",
+				"KOTA": "KO",
+				"MARWAHI": "MR",
+				"MASTURI": "MS",
+				"BILHA": "BL",
+				"PENDRAROAD": "PE",
+				"TAKHATPUR":"TA"
+		    },
+			"MUNGELI": {
+				"MUNGELI": "MU",
+				"PATHARIA": "PA",
+				"PATHRIYA":"PA",
+				"LORMI": "LO"
+				
+		    },
+			"DURG": {
+				"DURG": "DU",
+				"DHAMDHA": "DH",
+				"PATAN": "PT"
+		   },
+			"BEMETARA": {
+				"BEMETARA": "BE",
+				"BERLA": "BR",
+				"SAJA": "SJ",
+				"NAWAGARH": "NA"
+		    },
+			"RAJNANDGAON": {
+			    "RAJNANDGAON": "RG",
+				"MOHLA": "MO",
+				"KHAIRAGARH": "KH",
+				"DONGARGARH": "DG",
+				"DONGARGAON": "DN",
+				"DANGARGAON" :"DG",
+				"CHHUIKHADAN": "CH",
+				"CHHURIYA": "CR",
+				"CHOUKI": "CU",
+				"GANDI": "GD"
+				
+	          },
+			"KAWARDHA": {
+				"KAWARDHA": "KW",
+				"PANDARIA": "PN",
+				"PANDARIYA":"PN",
+				"BODLA":"BO"
+			},
+			"DANTEWADA": {
+				"DANTEWADA": "DW",
+				"BIJAPUR": "BJ",
+				"KONTA": "KT",
+				"SUKMA": "SM"
+		    },
+			"KANKER": {
+				"KANKER": "KK",
+				"BHANUPRATAPUR": "BN",
+				"PANKHAJUR": "PK",
+				"ANTAGARH": "AN",
+				"NARAYANPUR": "NR"
+             },
+			"BASTAR": {
+				"JAGDALPUR": "JG",
+				"KONDAGAON": "KN",
+				"KESHKAL": "KE"
+			},
+			"JANJGIRCHAMPA": {
+				"JANJGIR": "JN",
+				"MALKHARODA": "ML",
+				"MALKHAROUDA":"ML",
+				"PALMGARH": "PM",
+				"PAMGARH":"PM",
+				"SAKTI": "SK",
+				"DABHARA": "DB",
+				"DABHRA":"DB",
+				"JAJAIPUR": "JI",
+				"NAWAGARH": "NW",
+				"AKALTARA": "AK",
+				"CHAMPA": "CA"
+	        },
+			"KORIYA": {
+				"BAIKUNTHPUR": "BK",
+				"MANENDRAGARH": "MN",
+				"MANEDRAGARH":"MN",
+				"BHARATPUR": " BHT"
+	        },
+			"SARGUJA": {
+				"AMBIKAPUR": "AM",
+				"AMBIKAR":"AM",
+				"SITAPUR": "SI",
+				"BALRAMPUR": "BAL",
+				"KUSMI": "KM",
+				"RAMANUJGANJ": "RM",
+				"SURAJPUR": "SU",
+				"PRATAPPUR": "PR"
+			},
+			"JASHPUR": {
+				"JASHPUR": "JA",
+				"BAGEECHA": "BG",
+				"KUNKURI": "KU",
+				"PATHALGAON": "PG",
+				"PATTHALGAON": "PG"
+
+	        },
+			"RAIGARH": {
+				"RAIGARH": "RI",
+				"DHARMJAIGARH": "DJ",
+				"GHARGHORA": "GH",
+				"KHARSIYA": "KS",
+				"SARANGGARH": "SR"
+				
+		    },
+			"KORBA": {
+				"KORBA": "KR",
+				"KATGHORA": "KG",
+				"HARDIBAZAR": "HA",
+				"PALI": "PL"
+		   },
+			"DHAMTARI": {
+				"DHAMTARI": "DT",
+				"KURUD": "KD",
+				"NAGRI": "NG"
+			}
+			
+	    }
+	}
+}
